@@ -2,7 +2,7 @@
 import json, os, re, smtplib, sys, urllib.request
 from email.message import EmailMessage
 
-URL = os.environ.get("LIVEATC_URL", "https://www.liveatc.net/topfeeds.php")
+URL = os.environ.get("LIVEATC_URL", "https://liveatc.net/topfeeds.php")
 THRESHOLD = int(os.environ.get("THRESHOLD", "20"))
 STATE = "state.json"
 
