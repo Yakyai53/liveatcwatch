@@ -15,9 +15,9 @@ jobs:
           restore-keys: state-
       - run: python monitor.py
         env:
-          SMTP_USER: ${{ secrets.SMTP_USER }}
-          SMTP_PASS: ${{ secrets.SMTP_PASS }}
-          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          SMTP_USER: ${{ secrets.anderskirwan@gmail.com }}
+          SMTP_PASS: ${{ secrets.kvarnberget1972 }}
+          EMAIL_TO: ${{ secrets.anders53@gmail.com }}
       - uses: actions/cache/save@v4
         if: always()
         with:
